@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Windows.Universal" Version="10.0.10586.0" /> 
+    <PackageReference Include="Microsoft.NET.Native.Framework.1.7" Version="1.7.25531.0" /> 
+    <PackageReference Include="Microsoft.NET.Native.Runtime.1.7" Version="1.7.25531.0" /> 
+    <PackageReference Include="Microsoft.Advertising.Xaml" Version="10.1811.1.0" /> 
+    <PackageReference Include="Microsoft.VCLibs.140.00" Version="14.0.26706.0" /> 
+  </ItemGroup>
+</Project>
